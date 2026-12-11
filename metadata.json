@@ -1,0 +1,6 @@
+{
+  "name": "Trạm Mây v28.0",
+  "description": "Topo-Weather Trekking Safety & Săn Mây 3D — Bản đồ thời tiết núi cao, săn mây, trekking an toàn và bầu trời sao.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
